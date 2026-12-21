@@ -119,3 +119,6 @@ h1,h2,h3,h4{line-height:1.1;letter-spacing:-.025em}h1,h2,h3{margin-top:0}
     height: 1680px;
   }
 }
+
+/* SEO: footer headings converted from h4 */
+footer .footer-heading{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin:0 0 15px;font-weight:700;line-height:1.3}
